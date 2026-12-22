@@ -4,6 +4,12 @@ All notable changes to Stux.Dev Servicepage are documented here.
 
 Each release's sections come in this order: Added, Changed, Fixed, Removed, Security, Deprecated. This project uses [Date Versioning](https://datevers.ing) since v26.10.23 (`YY.MM.DD`, the UTC release date, with `-1`, `-2`… for later releases the same day); earlier releases used [Semantic Versioning](https://semver.org/).
 
+## v26.12.22
+
+### Changed
+
+- The README's footer is the standard Stux.Dev one, the same in every Stux.Dev repository: built and maintained by Stux.Dev, hosted by Stuxedo, part of the Stux.Group brand of businesses.
+
 ## v26.11.15-1
 
 ### Changed
